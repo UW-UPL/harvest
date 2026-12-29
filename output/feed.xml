@@ -378,7 +378,7 @@
     <item>
       <title>List of WISCERS 2024 Faculty Mentors</title>
       <link>https://www.noguera.dev/blog/2024/12/09/list-of-wiscers-2024-faculty-mentors/</link>
-      <description>I participated in Wisconsin Science and Computing Emerging Research Stars WISCERS as part of the 2022-23 cohort and really enjoyed the experience. Even if you’re uncertain, you should definetly appl...</description>
+      <description>Faculty mentor choices sorted by research group and annotated with research interests</description>
       <author>Blog on Michael Noguera</author>
       <pubDate>Mon, 09 Dec 2024 00:00:00 +0000</pubDate>
       <guid>https://www.noguera.dev/blog/2024/12/09/list-of-wiscers-2024-faculty-mentors/</guid>
@@ -770,7 +770,7 @@
     <item>
       <title>Exploring the Anshel-Anshel-Goldfeld Key Exchange System</title>
       <link>https://www.noguera.dev/blog/2022/12/28/exploring-the-anshel-anshel-goldfeld-key-exchange-system/</link>
-      <description>Final project for CS 642 Information Security at UW-Madison, Fall 2022 sophomore year. Two UPL friends and I implemented the Anshel-Anshel-Goldfeld key exchange protocol and wrote our term paper a...</description>
+      <description>For our final project in Information Security, we created and tested the first generic AAG implementation.</description>
       <author>Blog on Michael Noguera</author>
       <pubDate>Wed, 28 Dec 2022 00:00:00 +0000</pubDate>
       <guid>https://www.noguera.dev/blog/2022/12/28/exploring-the-anshel-anshel-goldfeld-key-exchange-system/</guid>
@@ -786,7 +786,7 @@
     <item>
       <title>A CS Course Map for Incoming UW-Madison Students</title>
       <link>https://www.noguera.dev/course-map/</link>
-      <description>Visit post for details.</description>
+      <description>Your first lesson on campus: reading dependency graphs.</description>
       <author>Blog on Michael Noguera</author>
       <pubDate>Tue, 07 Jun 2022 00:00:00 +0000</pubDate>
       <guid>https://www.noguera.dev/course-map/</guid>
@@ -810,7 +810,7 @@
     <item>
       <title>Hugo Shortcode: License Badges on Code Blocks</title>
       <link>https://www.noguera.dev/blog/2021/12/22/hugo-shortcode-license-badges-on-code-blocks/</link>
-      <description>One of my favorite features of the static site generator Hugo is “shortcodes”, which allow you to abstract away chunks of website content and invoke them from your markdown posts. The Hugo community h...</description>
+      <description>Add Github-style badges to your markdown code blocks in Hugo.</description>
       <author>Blog on Michael Noguera</author>
       <pubDate>Wed, 22 Dec 2021 00:00:00 +0000</pubDate>
       <guid>https://www.noguera.dev/blog/2021/12/22/hugo-shortcode-license-badges-on-code-blocks/</guid>
@@ -826,7 +826,7 @@
     <item>
       <title>AP Chem: Spectrophotometric Mixture Analysis</title>
       <link>https://www.noguera.dev/blog/2020/01/14/ap-chem-spectrophotometric-mixture-analysis/</link>
-      <description>To determine the composition of a mystery mixture consisting of various types of food coloring, I wrote this program that works with Vernier’s Spectral Analysis software.</description>
+      <description>Applying matrix optimization methods to a food-coloring mixture lab.</description>
       <author>Blog on Michael Noguera</author>
       <pubDate>Tue, 14 Jan 2020 00:00:00 +0000</pubDate>
       <guid>https://www.noguera.dev/blog/2020/01/14/ap-chem-spectrophotometric-mixture-analysis/</guid>
@@ -836,13 +836,13 @@
       <link>https://www.noguera.dev/blog/2019/10/04/zybooks-autoplay/</link>
       <description>Zybooks online textbooks include animated activities that you must watch to completion. This script makes them auto-play at double speed when you load the page.</description>
       <author>Blog on Michael Noguera</author>
-      <pubDate>Fri, 04 Oct 2019 12:00:44 -0500</pubDate>
+      <pubDate>Fri, 04 Oct 2019 17:00:44 +0000</pubDate>
       <guid>https://www.noguera.dev/blog/2019/10/04/zybooks-autoplay/</guid>
     </item>
     <item>
       <title>TJCTF 2019: All The Zips</title>
       <link>https://www.noguera.dev/blog/2019/04/06/tjctf-2019-all-the-zips/</link>
-      <description>Forensics - 20 points 140 zips in the zip, all protected by a dictionary word. This was the first zip file challenge that I attempted. Afterwards, I have noticed that almost every CTF competition has...</description>
+      <description>A guide to cracking zip file passwords for the quintessential CTF challenge.</description>
       <author>Blog on Michael Noguera</author>
       <pubDate>Sat, 06 Apr 2019 00:00:00 +0000</pubDate>
       <guid>https://www.noguera.dev/blog/2019/04/06/tjctf-2019-all-the-zips/</guid>
@@ -850,7 +850,7 @@
     <item>
       <title>Reverse Engineering the Wisconsin Driver Practice Test</title>
       <link>https://www.noguera.dev/blog/2019/04/04/reverse-engineering-the-wisconsin-driver-practice-test/</link>
-      <description>Note from a future me, after I took the test: It’s pretty easy but it tries to trick you. Glance over these questions because they were good to know. The Problem I am currently taking Drivers’ Ed, and...</description>
+      <description>I extracted the question bank from the WI DMV Driver Practice Test Android app to be able to use the questions without a phone.</description>
       <author>Blog on Michael Noguera</author>
       <pubDate>Thu, 04 Apr 2019 00:00:00 +0000</pubDate>
       <guid>https://www.noguera.dev/blog/2019/04/04/reverse-engineering-the-wisconsin-driver-practice-test/</guid>
@@ -858,7 +858,7 @@
     <item>
       <title>Hack This Site: Basic Challenges</title>
       <link>https://www.noguera.dev/blog/2018/12/03/hack-this-site-basic-challenges/</link>
-      <description>Basic 1: HTML Comment This level is what we call “The Idiot Test”, if you can’t complete it, don’t give up on learning all you can, but, don’t go begging to someone else for the answer, thats one way...</description>
+      <description>I solve the first 10 challenges on HackThisSite.com. Minus one.</description>
       <author>Blog on Michael Noguera</author>
       <pubDate>Mon, 03 Dec 2018 00:00:00 +0000</pubDate>
       <guid>https://www.noguera.dev/blog/2018/12/03/hack-this-site-basic-challenges/</guid>
@@ -866,7 +866,7 @@
     <item>
       <title>How To: Blind SQL Injection, HSCTF 2018: Password</title>
       <link>https://www.noguera.dev/blog/2018/07/19/how-to-blind-sql-injection-hsctf-2018-password/</link>
-      <description>Here are some rudimentary notes on how I solved the challenge ‘Password’ for HSCTF 2018. The puzzle gave a mock-up social media website with a login form, and asked that you retrieve Keith’s password...</description>
+      <description>How to perform a blind SQL injection manually.</description>
       <author>Blog on Michael Noguera</author>
       <pubDate>Thu, 19 Jul 2018 00:00:00 +0000</pubDate>
       <guid>https://www.noguera.dev/blog/2018/07/19/how-to-blind-sql-injection-hsctf-2018-password/</guid>

@@ -327,7 +327,7 @@
       "link": "https://www.noguera.dev/blog/2024/12/09/list-of-wiscers-2024-faculty-mentors/",
       "author": "Blog on Michael Noguera",
       "date": "2024-12-09",
-      "description": "I participated in Wisconsin Science and Computing Emerging Research Stars WISCERS as part of the 2022-23 cohort and really enjoyed the experience. Even if you’re uncertain, you should definetly appl..."
+      "description": "Faculty mentor choices sorted by research group and annotated with research interests"
     },
     {
       "title": "In defense of bad grammar",
@@ -670,7 +670,7 @@
       "link": "https://www.noguera.dev/blog/2022/12/28/exploring-the-anshel-anshel-goldfeld-key-exchange-system/",
       "author": "Blog on Michael Noguera",
       "date": "2022-12-28",
-      "description": "Final project for CS 642 Information Security at UW-Madison, Fall 2022 sophomore year. Two UPL friends and I implemented the Anshel-Anshel-Goldfeld key exchange protocol and wrote our term paper a..."
+      "description": "For our final project in Information Security, we created and tested the first generic AAG implementation."
     },
     {
       "title": "LINK.social Exposed Users' Sensitive Information \u0026 Mass Account Hijacking",
@@ -684,7 +684,7 @@
       "link": "https://www.noguera.dev/course-map/",
       "author": "Blog on Michael Noguera",
       "date": "2022-06-07",
-      "description": "Visit post for details."
+      "description": "Your first lesson on campus: reading dependency graphs."
     },
     {
       "title": "YikYak Is Exposing Millions of User Locations",
@@ -705,7 +705,7 @@
       "link": "https://www.noguera.dev/blog/2021/12/22/hugo-shortcode-license-badges-on-code-blocks/",
       "author": "Blog on Michael Noguera",
       "date": "2021-12-22",
-      "description": "One of my favorite features of the static site generator Hugo is “shortcodes”, which allow you to abstract away chunks of website content and invoke them from your markdown posts. The Hugo community h..."
+      "description": "Add Github-style badges to your markdown code blocks in Hugo."
     },
     {
       "title": "Mysterious Broken Bootloader",
@@ -719,7 +719,7 @@
       "link": "https://www.noguera.dev/blog/2020/01/14/ap-chem-spectrophotometric-mixture-analysis/",
       "author": "Blog on Michael Noguera",
       "date": "2020-01-14",
-      "description": "To determine the composition of a mystery mixture consisting of various types of food coloring, I wrote this program that works with Vernier’s Spectral Analysis software."
+      "description": "Applying matrix optimization methods to a food-coloring mixture lab."
     },
     {
       "title": "Zybooks Autoplay",
@@ -733,28 +733,28 @@
       "link": "https://www.noguera.dev/blog/2019/04/06/tjctf-2019-all-the-zips/",
       "author": "Blog on Michael Noguera",
       "date": "2019-04-06",
-      "description": "Forensics - 20 points 140 zips in the zip, all protected by a dictionary word. This was the first zip file challenge that I attempted. Afterwards, I have noticed that almost every CTF competition has..."
+      "description": "A guide to cracking zip file passwords for the quintessential CTF challenge."
     },
     {
       "title": "Reverse Engineering the Wisconsin Driver Practice Test",
       "link": "https://www.noguera.dev/blog/2019/04/04/reverse-engineering-the-wisconsin-driver-practice-test/",
       "author": "Blog on Michael Noguera",
       "date": "2019-04-04",
-      "description": "Note from a future me, after I took the test: It’s pretty easy but it tries to trick you. Glance over these questions because they were good to know. The Problem I am currently taking Drivers’ Ed, and..."
+      "description": "I extracted the question bank from the WI DMV Driver Practice Test Android app to be able to use the questions without a phone."
     },
     {
       "title": "Hack This Site: Basic Challenges",
       "link": "https://www.noguera.dev/blog/2018/12/03/hack-this-site-basic-challenges/",
       "author": "Blog on Michael Noguera",
       "date": "2018-12-03",
-      "description": "Basic 1: HTML Comment This level is what we call “The Idiot Test”, if you can’t complete it, don’t give up on learning all you can, but, don’t go begging to someone else for the answer, thats one way..."
+      "description": "I solve the first 10 challenges on HackThisSite.com. Minus one."
     },
     {
       "title": "How To: Blind SQL Injection, HSCTF 2018: Password",
       "link": "https://www.noguera.dev/blog/2018/07/19/how-to-blind-sql-injection-hsctf-2018-password/",
       "author": "Blog on Michael Noguera",
       "date": "2018-07-19",
-      "description": "Here are some rudimentary notes on how I solved the challenge ‘Password’ for HSCTF 2018. The puzzle gave a mock-up social media website with a login form, and asked that you retrieve Keith’s password..."
+      "description": "How to perform a blind SQL injection manually."
     },
     {
       "title": "Making backups of hard drives using the bash utility “dd”",
