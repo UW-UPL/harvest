@@ -5,8 +5,16 @@
     <link>https://upl.cs.wisc.edu</link>
     <description>Aggregated blog posts from UPL members</description>
     <language>en-us</language>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 17:00:00 +0000</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:00:00 +0000</lastBuildDate>
+    <item>
+      <title>ctx.Err() Was Waiting on a Global Lock</title>
+      <link>https://dteather.com/blogs/canceled-context-lock/</link>
+      <description>In Go 1.25.2 through 1.27, calling ctx.Err on a canceled context can wait on a shared global lock. Here&#39;s why the lock was there and why it&#39;s safe to skip.</description>
+      <author>David Teather</author>
+      <pubDate>Tue, 29 Dec 2026 17:00:00 +0000</pubDate>
+      <guid>https://dteather.com/blogs/canceled-context-lock/</guid>
+    </item>
     <item>
       <title>Thoughts on the Riemann Hypothesis Proof</title>
       <link>https://mdberkey.github.io/blog/thoughts-on-riemann-hypothesis-proof/</link>

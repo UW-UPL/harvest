@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "title": "ctx.Err() Was Waiting on a Global Lock",
+      "link": "https://dteather.com/blogs/canceled-context-lock/",
+      "author": "David Teather",
+      "date": "2026-12-29",
+      "description": "In Go 1.25.2 through 1.27, calling ctx.Err on a canceled context can wait on a shared global lock. Here's why the lock was there and why it's safe to skip."
+    },
+    {
       "title": "Thoughts on the Riemann Hypothesis Proof",
       "link": "https://mdberkey.github.io/blog/thoughts-on-riemann-hypothesis-proof/",
       "author": "Michael Berkey",
