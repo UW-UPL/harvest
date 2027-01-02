@@ -88,14 +88,6 @@
       <guid>https://www.amoses.dev/then/2026-05-01/</guid>
     </item>
     <item>
-      <title>Solving &#34;I Dropped a Neural Net&#34;</title>
-      <link>https://dteather.com/blogs/js-dropped-my-nn/</link>
-      <description>How I solved the &#39;I Dropped a Neural Net&#39; weight permutation puzzle: why pairing beats ordering, Hungarian matching, and the fingerprint that fixed bad pairs.</description>
-      <author>David Teather</author>
-      <pubDate>Fri, 24 Apr 2026 17:00:00 +0000</pubDate>
-      <guid>https://dteather.com/blogs/js-dropped-my-nn/</guid>
-    </item>
-    <item>
       <title>PostgreSQL Advisory Locks vs Row Locks: pg_advisory_xact_lock Explained</title>
       <link>https://dteather.com/blogs/postgres-advisory-locks/</link>
       <description>Postgres advisory locks explained: when to use pgadvisoryxactlock vs pgadvisorylock vs SELECT FOR UPDATE, with scope, keys, deadlocks, and Go code.</description>
@@ -270,14 +262,6 @@
       <author>Nick Winans</author>
       <pubDate>Tue, 29 Jul 2025 00:00:00 +0000</pubDate>
       <guid>https://nick.winans.io/blog/perfect-keyboard/</guid>
-    </item>
-    <item>
-      <title>Why 99% of GitHub Projects Die (And the 3 Rules That Got Me 3M+ Downloads)</title>
-      <link>https://dteather.com/blogs/why-99-percent-of-github-projects-fail/</link>
-      <description>I found the 3 rules that took my TikTokAPI project from 0 to 6K stars and 3M downloads: search validation, friction elimination, and discoverability tactics.</description>
-      <author>David Teather</author>
-      <pubDate>Mon, 14 Jul 2025 15:00:00 +0000</pubDate>
-      <guid>https://dteather.com/blogs/why-99-percent-of-github-projects-fail/</guid>
     </item>
     <item>
       <title>Create, Don&#39;t Consume</title>
